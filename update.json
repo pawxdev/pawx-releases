@@ -1,1 +1,1 @@
-{"apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk", "latestName": "9.4", "latestVersion": 134, "notes": "Big video upload fix: videos over 25 MB (up to 5 GB) now upload via your Drive, with exact error messages and a Retry button if an upload fails."}
+{"apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk", "latestName": "9.5", "latestVersion": 135, "notes": "Unread count fix: the 2-3 badge now clears as soon as you open and see the chat."}
