@@ -1,1 +1,1 @@
-{"apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk", "latestName": "9.3", "latestVersion": 133, "notes": "Videos up to 5 GB via your Drive with progress, and Saved Messages photos fix."}
+{"apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk", "latestName": "9.4", "latestVersion": 134, "notes": "Big video upload fix: videos over 25 MB (up to 5 GB) now upload via your Drive, with exact error messages and a Retry button if an upload fails."}
