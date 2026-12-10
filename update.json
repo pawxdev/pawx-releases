@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
-  "latestName": "10.5",
-  "latestVersion": 145,
-  "notes": "Video pinch zoom: pinch with two fingers to zoom, drag to pan, double-tap to zoom or reset. Left swipe controls brightness, right swipe controls volume, in both players."
+  "latestName": "10.6",
+  "latestVersion": 146,
+  "notes": "Full-screen video: videos now fill the phone screen with the correct aspect ratio in portrait and landscape, no square box."
 }
