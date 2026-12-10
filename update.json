@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
-  "latestName": "10.0",
-  "latestVersion": 140,
-  "notes": "Retry upload button fix: failed video uploads can be retried with one tap, even after restarting the app."
+  "latestName": "10.1",
+  "latestVersion": 141,
+  "notes": "Native background upload: big videos upload at full speed in background, even with screen locked."
 }
