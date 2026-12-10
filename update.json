@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
-  "latestName": "10.1",
-  "latestVersion": 141,
-  "notes": "Native background upload: big videos upload at full speed in background, even with screen locked."
+  "latestName": "10.2",
+  "latestVersion": 142,
+  "notes": "Direct video play: big videos now stream and play instantly in the app, no download needed first."
 }
