@@ -1,1 +1,6 @@
-{"apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk", "latestName": "9.8", "latestVersion": 138, "notes": "Video upload fix: uploads no longer stuck at 0%, progress moves from the first seconds."}
+{
+  "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
+  "latestName": "9.9",
+  "latestVersion": 139,
+  "notes": "Video upload reliability: uploads survive slow internet, rate limits and background. Flip camera button in video call."
+}
