@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
-  "latestName": "10.4",
-  "latestVersion": 144,
-  "notes": "Direct video play plus rotation fix: videos stream and play in the native player without downloading, rotating a video no longer rotates the whole app, and going back returns to portrait."
+  "latestName": "10.5",
+  "latestVersion": 145,
+  "notes": "Video pinch zoom: pinch with two fingers to zoom, drag to pan, double-tap to zoom or reset. Left swipe controls brightness, right swipe controls volume, in both players."
 }
