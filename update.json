@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
-  "latestName": "10.2",
-  "latestVersion": 142,
-  "notes": "Direct video play: big videos now stream and play instantly in the app, no download needed first."
+  "latestName": "10.4",
+  "latestVersion": 144,
+  "notes": "Direct video play plus rotation fix: videos stream and play in the native player without downloading, rotating a video no longer rotates the whole app, and going back returns to portrait."
 }
