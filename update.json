@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
-  "latestName": "10.8",
-  "latestVersion": 148,
-  "notes": "Links now open properly, and group videos reach every member. Old group videos recover when a member who has the key opens the group."
+  "latestName": "10.9",
+  "latestVersion": 149,
+  "notes": "Group invite links open as a proper Join card, every type of link works, Pawx Chat now appears in the Android share sheet, fingerprint unlock, chats always open at the latest message with a scroll-down arrow, and the whole app is smoother."
 }
