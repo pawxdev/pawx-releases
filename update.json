@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/pawxdev/pawx-releases/releases/latest/download/PawxChat.apk",
-  "latestName": "10.7",
-  "latestVersion": 147,
-  "notes": "Group video fix: videos now upload in groups too, group key restores after reinstall."
+  "latestName": "10.8",
+  "latestVersion": 148,
+  "notes": "Links now open properly, and group videos reach every member. Old group videos recover when a member who has the key opens the group."
 }
